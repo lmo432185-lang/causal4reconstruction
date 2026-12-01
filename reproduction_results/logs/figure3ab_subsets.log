@@ -1,0 +1,640 @@
+Checking (k,l)=(1,1)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=1_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 19.935 s (CPU time: 10.488 s)
+>> >> estimation time:    0.001 s (CPU time: 0.001 s)
+>> >> total time:         19.936 s (CPU time: 10.489 s)
+Checking (k,l)=(2,1)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=2_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 14.562 s (CPU time: 8.127 s)
+>> >> estimation time:    0.001 s (CPU time: 0.001 s)
+>> >> total time:         14.562 s (CPU time: 8.128 s)
+Checking (k,l)=(1,2)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=1_2bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 7.533 s (CPU time: 5.412 s)
+>> >> estimation time:    0.006 s (CPU time: 0.005 s)
+>> >> total time:         7.539 s (CPU time: 5.417 s)
+Checking (k,l)=(3,1)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=3_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 11.755 s (CPU time: 6.288 s)
+>> >> estimation time:    0.001 s (CPU time: 0.001 s)
+>> >> total time:         11.756 s (CPU time: 6.289 s)
+Checking (k,l)=(1,3)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=1_3bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 14.451 s (CPU time: 7.935 s)
+>> >> estimation time:    0.000 s (CPU time: 0.000 s)
+>> >> total time:         14.452 s (CPU time: 7.936 s)
+Checking (k,l)=(4,1)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=4_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 14.617 s (CPU time: 8.159 s)
+>> >> estimation time:    0.001 s (CPU time: 0.001 s)
+>> >> total time:         14.617 s (CPU time: 8.160 s)
+Checking (k,l)=(1,4)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=1_4bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 13.697 s (CPU time: 7.852 s)
+>> >> estimation time:    0.001 s (CPU time: 0.001 s)
+>> >> total time:         13.698 s (CPU time: 7.852 s)
+Checking (k,l)=(5,1)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=5_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 11.993 s (CPU time: 7.304 s)
+>> >> estimation time:    0.001 s (CPU time: 0.001 s)
+>> >> total time:         11.993 s (CPU time: 7.304 s)
+Checking (k,l)=(1,5)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=1_5bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 14.655 s (CPU time: 7.844 s)
+>> >> estimation time:    0.000 s (CPU time: 0.000 s)
+>> >> total time:         14.656 s (CPU time: 7.844 s)
+Checking (k,l)=(6,1)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=6_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 15.409 s (CPU time: 8.391 s)
+>> >> estimation time:    0.000 s (CPU time: 0.000 s)
+>> >> total time:         15.409 s (CPU time: 8.392 s)
+Checking (k,l)=(1,6)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=1_6bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 15.593 s (CPU time: 8.384 s)
+>> >> estimation time:    0.000 s (CPU time: 0.000 s)
+>> >> total time:         15.594 s (CPU time: 8.384 s)
+Checking (k,l)=(7,1)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=7_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 16.116 s (CPU time: 8.395 s)
+>> >> estimation time:    0.015 s (CPU time: 0.008 s)
+>> >> total time:         16.131 s (CPU time: 8.404 s)
+Checking (k,l)=(1,7)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=1_7bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 16.238 s (CPU time: 10.230 s)
+>> >> estimation time:    0.001 s (CPU time: 0.001 s)
+>> >> total time:         16.239 s (CPU time: 10.232 s)
+Checking (k,l)=(8,1)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=8_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 13.659 s (CPU time: 7.552 s)
+>> >> estimation time:    0.002 s (CPU time: 0.002 s)
+>> >> total time:         13.661 s (CPU time: 7.553 s)
+Checking (k,l)=(1,8)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=1_8bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 13.477 s (CPU time: 7.423 s)
+>> >> estimation time:    0.001 s (CPU time: 0.001 s)
+>> >> total time:         13.478 s (CPU time: 7.424 s)
+Checking (k,l)=(9,1)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=9_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 16.870 s (CPU time: 8.429 s)
+>> >> estimation time:    0.001 s (CPU time: 0.001 s)
+>> >> total time:         16.871 s (CPU time: 8.429 s)
+Checking (k,l)=(1,9)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=1_9bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 14.138 s (CPU time: 8.706 s)
+>> >> estimation time:    0.010 s (CPU time: 0.005 s)
+>> >> total time:         14.148 s (CPU time: 8.711 s)
+Checking (k,l)=(10,1)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=10_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 16.628 s (CPU time: 8.996 s)
+>> >> estimation time:    0.001 s (CPU time: 0.001 s)
+>> >> total time:         16.629 s (CPU time: 8.997 s)
+Checking (k,l)=(1,10)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=1_10bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 16.314 s (CPU time: 8.745 s)
+>> >> estimation time:    0.001 s (CPU time: 0.001 s)
+>> >> total time:         16.314 s (CPU time: 8.745 s)
+Checking (k,l)=(11,1)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=11_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 19.580 s (CPU time: 10.572 s)
+>> >> estimation time:    0.001 s (CPU time: 0.001 s)
+>> >> total time:         19.580 s (CPU time: 10.573 s)
+Checking (k,l)=(1,11)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=1_11bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 18.147 s (CPU time: 9.804 s)
+>> >> estimation time:    0.001 s (CPU time: 0.001 s)
+>> >> total time:         18.148 s (CPU time: 9.805 s)
+Checking (k,l)=(12,1)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=12_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 22.134 s (CPU time: 12.044 s)
+>> >> estimation time:    0.002 s (CPU time: 0.002 s)
+>> >> total time:         22.136 s (CPU time: 12.045 s)
+Checking (k,l)=(1,12)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=1_12bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 15.087 s (CPU time: 8.275 s)
+>> >> estimation time:    0.001 s (CPU time: 0.001 s)
+>> >> total time:         15.088 s (CPU time: 8.276 s)
+Checking (k,l)=(13,1)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=13_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 19.375 s (CPU time: 10.462 s)
+>> >> estimation time:    0.002 s (CPU time: 0.002 s)
+>> >> total time:         19.376 s (CPU time: 10.463 s)
+Checking (k,l)=(1,13)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=1_13bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 16.686 s (CPU time: 9.322 s)
+>> >> estimation time:    0.001 s (CPU time: 0.001 s)
+>> >> total time:         16.688 s (CPU time: 9.323 s)
+Checking (k,l)=(14,1)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=14_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 18.227 s (CPU time: 9.877 s)
+>> >> estimation time:    0.011 s (CPU time: 0.006 s)
+>> >> total time:         18.238 s (CPU time: 9.884 s)
+Checking (k,l)=(1,14)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=1_14bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 15.890 s (CPU time: 9.176 s)
+>> >> estimation time:    0.001 s (CPU time: 0.001 s)
+>> >> total time:         15.892 s (CPU time: 9.178 s)
+Checking (k,l)=(15,1)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=15_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 11.091 s (CPU time: 8.018 s)
+>> >> estimation time:    0.007 s (CPU time: 0.005 s)
+>> >> total time:         11.098 s (CPU time: 8.023 s)
+Checking (k,l)=(1,15)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=1_15bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 10.213 s (CPU time: 8.460 s)
+>> >> estimation time:    0.002 s (CPU time: 0.002 s)
+>> >> total time:         10.215 s (CPU time: 8.461 s)
+Checking (k,l)=(16,1)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=16_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 11.092 s (CPU time: 9.050 s)
+>> >> estimation time:    0.017 s (CPU time: 0.012 s)
+>> >> total time:         11.109 s (CPU time: 9.062 s)
+Checking (k,l)=(1,16)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=1_16bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 10.478 s (CPU time: 8.570 s)
+>> >> estimation time:    0.008 s (CPU time: 0.008 s)
+>> >> total time:         10.485 s (CPU time: 8.578 s)
+Checking (k,l)=(17,1)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=17_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 18.003 s (CPU time: 11.118 s)
+>> >> estimation time:    0.037 s (CPU time: 0.010 s)
+>> >> total time:         18.040 s (CPU time: 11.128 s)
+Checking (k,l)=(1,17)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=1_17bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 15.128 s (CPU time: 11.818 s)
+>> >> estimation time:    0.009 s (CPU time: 0.009 s)
+>> >> total time:         15.137 s (CPU time: 11.828 s)
+Checking (k,l)=(18,1)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=18_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 14.564 s (CPU time: 11.916 s)
+>> >> estimation time:    0.017 s (CPU time: 0.017 s)
+>> >> total time:         14.581 s (CPU time: 11.933 s)
+Checking (k,l)=(1,18)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=1_18bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 14.814 s (CPU time: 12.005 s)
+>> >> estimation time:    0.013 s (CPU time: 0.013 s)
+>> >> total time:         14.827 s (CPU time: 12.019 s)
+Checking (k,l)=(19,1)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=19_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 15.322 s (CPU time: 12.144 s)
+>> >> estimation time:    0.052 s (CPU time: 0.033 s)
+>> >> total time:         15.374 s (CPU time: 12.177 s)
+Checking (k,l)=(1,19)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=1_19bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 14.985 s (CPU time: 12.111 s)
+>> >> estimation time:    0.027 s (CPU time: 0.027 s)
+>> >> total time:         15.012 s (CPU time: 12.138 s)
+Checking (k,l)=(20,1)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=20_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 11.182 s (CPU time: 9.146 s)
+>> >> estimation time:    0.234 s (CPU time: 0.065 s)
+>> >> total time:         11.415 s (CPU time: 9.211 s)
+Checking (k,l)=(1,20)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=1_20bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 13.476 s (CPU time: 10.178 s)
+>> >> estimation time:    0.132 s (CPU time: 0.059 s)
+>> >> total time:         13.608 s (CPU time: 10.237 s)
+Checking (k,l)=(21,1)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=21_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 13.779 s (CPU time: 10.710 s)
+>> >> estimation time:    0.340 s (CPU time: 0.141 s)
+>> >> total time:         14.119 s (CPU time: 10.851 s)
+Checking (k,l)=(1,21)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=1_21bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 13.654 s (CPU time: 10.472 s)
+>> >> estimation time:    0.271 s (CPU time: 0.119 s)
+>> >> total time:         13.925 s (CPU time: 10.591 s)
+Checking (k,l)=(22,1)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=22_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 14.666 s (CPU time: 11.223 s)
+>> >> estimation time:    0.846 s (CPU time: 0.340 s)
+>> >> total time:         15.511 s (CPU time: 11.563 s)
+Checking (k,l)=(1,22)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=1_22bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 14.795 s (CPU time: 11.334 s)
+>> >> estimation time:    0.717 s (CPU time: 0.274 s)
+>> >> total time:         15.511 s (CPU time: 11.608 s)
+Checking (k,l)=(23,1)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=23_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 15.867 s (CPU time: 11.817 s)
+>> >> estimation time:    1.504 s (CPU time: 0.664 s)
+>> >> total time:         17.371 s (CPU time: 12.481 s)
+Checking (k,l)=(1,23)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB//TGIC2.0-K=1_23bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 15.653 s (CPU time: 11.800 s)
+>> >> estimation time:    1.503 s (CPU time: 0.593 s)
+>> >> total time:         17.156 s (CPU time: 12.392 s)
+Checking (k,l)=(24,1)
+Initialize new run ...
+>> mask on, and mask_size=1
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB/0to1//TGIC2.0-K=24_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 14.516 s (CPU time: 10.155 s)
+>> >> estimation time:    1.723 s (CPU time: 0.687 s)
+>> >> total time:         16.239 s (CPU time: 10.842 s)
+Initialize new run ...
+>> mask on, and mask_size=1
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB/1to0//TGIC2.0-K=24_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 14.842 s (CPU time: 10.904 s)
+>> >> estimation time:    1.649 s (CPU time: 0.741 s)
+>> >> total time:         16.491 s (CPU time: 11.645 s)
+Checking (k,l)=(1,24)
+Initialize new run ...
+>> mask on, and mask_size=1
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB/0to1//TGIC2.0-K=1_24bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 16.167 s (CPU time: 11.029 s)
+>> >> estimation time:    1.244 s (CPU time: 0.535 s)
+>> >> total time:         17.410 s (CPU time: 11.564 s)
+Initialize new run ...
+>> mask on, and mask_size=1
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB/1to0//TGIC2.0-K=1_24bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 14.507 s (CPU time: 10.446 s)
+>> >> estimation time:    1.463 s (CPU time: 0.592 s)
+>> >> total time:         15.970 s (CPU time: 11.038 s)
+Checking (k,l)=(25,1)
+Initialize new run ...
+>> mask on, and mask_size=1
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB/0to1//TGIC2.0-K=25_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 20.913 s (CPU time: 13.740 s)
+>> >> estimation time:    3.441 s (CPU time: 1.416 s)
+>> >> total time:         24.354 s (CPU time: 15.156 s)
+Initialize new run ...
+>> mask on, and mask_size=1
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB/1to0//TGIC2.0-K=25_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 17.407 s (CPU time: 12.078 s)
+>> >> estimation time:    3.363 s (CPU time: 1.409 s)
+>> >> total time:         20.771 s (CPU time: 13.487 s)
+Checking (k,l)=(1,25)
+Initialize new run ...
+>> mask on, and mask_size=1
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB/0to1//TGIC2.0-K=1_25bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 14.781 s (CPU time: 12.978 s)
+>> >> estimation time:    1.325 s (CPU time: 1.100 s)
+>> >> total time:         16.106 s (CPU time: 14.078 s)
+Initialize new run ...
+>> mask on, and mask_size=1
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB/1to0//TGIC2.0-K=1_25bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 20.457 s (CPU time: 16.317 s)
+>> >> estimation time:    1.502 s (CPU time: 1.208 s)
+>> >> total time:         21.960 s (CPU time: 17.525 s)
+Checking (k,l)=(26,1)
+Initialize new run ...
+>> mask on, and mask_size=1
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB/0to1//TGIC2.0-K=26_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 22.708 s (CPU time: 17.918 s)
+>> >> estimation time:    3.668 s (CPU time: 2.845 s)
+>> >> total time:         26.377 s (CPU time: 20.764 s)
+Initialize new run ...
+>> mask on, and mask_size=1
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB/1to0//TGIC2.0-K=26_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 24.424 s (CPU time: 18.301 s)
+>> >> estimation time:    3.433 s (CPU time: 2.741 s)
+>> >> total time:         27.857 s (CPU time: 21.042 s)
+Checking (k,l)=(1,26)
+Initialize new run ...
+>> mask on, and mask_size=1
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB/0to1//TGIC2.0-K=1_26bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 24.750 s (CPU time: 19.827 s)
+>> >> estimation time:    2.799 s (CPU time: 2.258 s)
+>> >> total time:         27.549 s (CPU time: 22.085 s)
+Initialize new run ...
+>> mask on, and mask_size=1
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB/1to0//TGIC2.0-K=1_26bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 14.933 s (CPU time: 14.176 s)
+>> >> estimation time:    2.818 s (CPU time: 2.278 s)
+>> >> total time:         17.751 s (CPU time: 16.453 s)
+Checking (k,l)=(27,1)
+Initialize new run ...
+>> mask on, and mask_size=1
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB/0to1//TGIC2.0-K=27_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 39.683 s (CPU time: 26.837 s)
+>> >> estimation time:    11.234 s (CPU time: 6.550 s)
+>> >> total time:         50.917 s (CPU time: 33.387 s)
+Initialize new run ...
+>> mask on, and mask_size=1
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB/1to0//TGIC2.0-K=27_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 31.881 s (CPU time: 21.949 s)
+>> >> estimation time:    7.420 s (CPU time: 6.009 s)
+>> >> total time:         39.301 s (CPU time: 27.958 s)
+Checking (k,l)=(1,27)
+Initialize new run ...
+>> mask on, and mask_size=1
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB/0to1//TGIC2.0-K=1_27bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 22.630 s (CPU time: 18.606 s)
+>> >> estimation time:    5.741 s (CPU time: 4.633 s)
+>> >> total time:         28.371 s (CPU time: 23.239 s)
+Initialize new run ...
+>> mask on, and mask_size=1
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB/1to0//TGIC2.0-K=1_27bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 21.397 s (CPU time: 20.186 s)
+>> >> estimation time:    5.827 s (CPU time: 4.685 s)
+>> >> total time:         27.224 s (CPU time: 24.871 s)
+Checking (k,l)=(28,1)
+Initialize new run ...
+>> mask on, and mask_size=1
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB/0to1//TGIC2.0-K=28_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 45.299 s (CPU time: 39.525 s)
+>> >> estimation time:    15.326 s (CPU time: 12.482 s)
+>> >> total time:         60.625 s (CPU time: 52.007 s)
+Initialize new run ...
+>> mask on, and mask_size=1
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB/1to0//TGIC2.0-K=28_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 46.754 s (CPU time: 37.964 s)
+>> >> estimation time:    14.810 s (CPU time: 12.099 s)
+>> >> total time:         61.564 s (CPU time: 50.064 s)
+Checking (k,l)=(1,28)
+Initialize new run ...
+>> mask on, and mask_size=1
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB/0to1//TGIC2.0-K=1_28bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 38.338 s (CPU time: 34.304 s)
+>> >> estimation time:    12.551 s (CPU time: 10.129 s)
+>> >> total time:         50.890 s (CPU time: 44.433 s)
+Initialize new run ...
+>> mask on, and mask_size=1
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure3AB/1to0//TGIC2.0-K=1_28bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 37.329 s (CPU time: 33.193 s)
+>> >> estimation time:    12.199 s (CPU time: 9.716 s)
+>> >> total time:         49.528 s (CPU time: 42.909 s)

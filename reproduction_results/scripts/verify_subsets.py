@@ -245,8 +245,56 @@ def fig3ab():
                         bbox_inches="tight", transparent=True)
 
 
+def fig3d():
+    from causal4.utils import Linear_R2
+
+    work = RAW / "panel_verification/Figure3D"
+    params = dict(N=10, T=1e8, DT=2e5, dt=.5, delay=3, order=(1, 1))
+    pairs = [(0, 1), (0, 2)]
+    values = []
+    pending = list(range(31))
+    while pending:
+        for strength in pending[:]:
+            run = RAW / f"HH10_{strength:02d}"
+            if not (run / "simulation_complete").is_file():
+                continue
+            print(f"Checking S={strength / 1000:.3f}", flush=True)
+            result = get_pairs(run / "EE/N=10", work / f"S{strength:02d}", pairs, **params)
+            values.append(result.assign(s=strength / 1000))
+            pending.remove(strength)
+            observed = pd.concat(values, ignore_index=True).sort_values(["s", "pre_id", "post_id"])
+            progress_file = RESULTS / "comparisons/figure3d_progress.csv"
+            temporary = progress_file.with_suffix(".tmp")
+            observed.to_csv(temporary, index=False)
+            temporary.replace(progress_file)
+        if pending:
+            time.sleep(20)
+    observed.to_pickle(work / "HH10_scan_s_dp.pkl")
+
+    import matplotlib.pyplot as plt
+    from scipy.optimize import curve_fit
+    script = ROOT / "manuscript_figs/Figure3.py"
+    source_lines = script.read_text().splitlines(keepends=True)
+    figure, panel = plt.subplots(figsize=(6, 5))
+    scope = {"pd": pd, "np": np, "line_rc": line_rc, "data_path": work,
+             "curve_fit": curve_fit, "key_map": MEASURES, "ax": {(1, 1): panel}}
+    code = "".join(source_lines[70:93])
+    exec(compile("\n" * 70 + code, str(script), "exec"), scope)
+    panel.text(-.15, 1.05, "D", fontsize=24, transform=panel.transAxes)
+    directory = RESULTS / "figures/Figure_3"
+    directory.mkdir(parents=True, exist_ok=True)
+    figure.savefig(directory / "Figure3D_pair_mask_verification.pdf", bbox_inches="tight", transparent=True)
+    slope, intercept = scope["pval"]
+    x = scope["df_plot"].s.to_numpy()[:20] ** 2
+    y = scope["causal_mean"].to_numpy()[:20]
+    summary = pd.DataFrame([{"quadratic_coefficient": slope, "intercept": intercept,
+                             "r_squared": Linear_R2(x, y, [slope, intercept])}])
+    summary.to_csv(RESULTS / "comparisons/figure3d_masked.csv", index=False)
+    print(summary.to_string(index=False), flush=True)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("panel", choices=("benchmark", "figure4b", "figure3c", "figure2a", "figure3ab"))
+    parser.add_argument("panel", choices=("benchmark", "figure4b", "figure3c", "figure2a", "figure3ab", "figure3d"))
     args = parser.parse_args()
-    {"benchmark": check_benchmark, "figure4b": fig4b, "figure3c": fig3c, "figure2a": fig2a, "figure3ab": fig3ab}[args.panel]()
+    {"benchmark": check_benchmark, "figure4b": fig4b, "figure3c": fig3c, "figure2a": fig2a, "figure3ab": fig3ab, "figure3d": fig3d}[args.panel]()

@@ -133,6 +133,16 @@ def collect_numerical():
                     "metric": entry["metric"] + "/" + key, "observed": entry[key],
                     "status": "pair-mask verification", "source": str(verification.relative_to(RESULTS)),
                 })
+    verification = COMPARISONS / "figure3ab_order_summary.csv"
+    if verification.is_file():
+        for entry in pd.read_csv(verification).to_dict("records"):
+            for key in ("relative_span", "order_28_vs_1"):
+                rows.append({
+                    "experiment": entry["panel"], "condition": "0→1",
+                    "metric": entry["metric"] + "/" + key, "observed": entry[key],
+                    "status": "pair-mask verification",
+                    "source": str(verification.relative_to(RESULTS)),
+                })
     columns = ["experiment", "condition", "metric", "paper_value", "observed", "difference", "status", "source"]
     pd.DataFrame(rows, columns=columns).to_csv(COMPARISONS / "numerical_comparison.csv", index=False)
 

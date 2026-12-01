@@ -10,7 +10,7 @@
 | S4 | 不同序对、分析历史长度与时延 | `param_scan_HH10.py` 扫 l=1,5,10,20 和 81 个时延；公开脚本有部分预期关系 |
 | S5 | 扫外部 Poisson 耦合强度与频率 | `HH/scan_fu.py`、`HH/scan_phase_space.py` 是扫描入口候选，图对应的原始参数及绘图未确认 |
 | S6 | 同质 HH100 邻接与全网/子网 ROC | `code4data/HH100_recon_pnas.py` 与 Fig. 4；子网四指标 AUC 1.000，已达正文引用的结果 |
-| S7 | Gaussian、均匀、指数、LN 耦合与 Song 2005 对照 | `code4data/HH100_recon_pnas.py` 与 YAML；Song2005 的 S7E 完成模拟、估计和单组绘图，TE 邻接真值 AUC 0.897629。其余多组运行中，历史模式 4 单独核对窄分布 |
+| S7 | Gaussian、均匀、指数、LN 耦合与 Song 2005 对照 | `code4data/HH100_recon_pnas.py` 与 YAML；Song2005 的 S7E 完成模拟、估计和单组绘图，TE 邻接真值 AUC 0.897629。六套公开流程和作者合并绘图均完成。缺 SI 原图，图布局与个案拟合仍待最终核对 |
 | S8 | 间接路径、共同驱动、单脉冲作用量与 S 的线性关系 | `HH/Initialization.h` 给出低 N 典型拓扑，`HH/scan_S_v.py` 提供电压记录；原始协议组合待确认 |
 | S9 | Allen 多刺激的双分布拟合、推断连接与相似性 | `code4data/test_allen.py`；缺 session 715093703 |
 | S10 | 其他 HH 子网组合的一致性 | 作者 Fig. 4 脚本确认前 20 单元的一个子网；其他分组与输出未确认 |

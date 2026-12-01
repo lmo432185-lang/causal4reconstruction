@@ -11,6 +11,22 @@ Fig. 4B/S6C,HH100/first20,CC/ground_truth_auc,1.0,1.0,0.0,computed,raw_results/H
 Fig. 4B/S6C,HH100/first20,MI/ground_truth_auc,1.0,1.0,0.0,computed,raw_results/HH100/auc.csv
 Fig. 4B/S6C,HH100/first20,GC/ground_truth_auc,1.0,1.0,0.0,computed,raw_results/HH100/auc.csv
 Fig. 4B/S6C,HH100/first20,TE/ground_truth_auc,1.0,1.0,0.0,computed,raw_results/HH100/auc.csv
+Fig. S7,HH100-E/all,CC/ground_truth_auc,,0.912077907287579,,computed,raw_results/HH100-E/auc.csv
+Fig. S7,HH100-E/all,CC/mixture_auc,,0.980805598402862,,computed,raw_results/HH100-E/auc.csv
+Fig. S7,HH100-E/all,MI/ground_truth_auc,,0.9116004844137666,,computed,raw_results/HH100-E/auc.csv
+Fig. S7,HH100-E/all,MI/mixture_auc,,0.9850921448745664,,computed,raw_results/HH100-E/auc.csv
+Fig. S7,HH100-E/all,GC/ground_truth_auc,,0.9119821741957612,,computed,raw_results/HH100-E/auc.csv
+Fig. S7,HH100-E/all,GC/mixture_auc,,0.9822990436087112,,computed,raw_results/HH100-E/auc.csv
+Fig. S7,HH100-E/all,TE/ground_truth_auc,,0.9114974038611772,,computed,raw_results/HH100-E/auc.csv
+Fig. S7,HH100-E/all,TE/mixture_auc,,0.9843856704396532,,computed,raw_results/HH100-E/auc.csv
+Fig. S7,HH100-G/all,CC/ground_truth_auc,,0.9998260029301538,,computed,raw_results/HH100-G/auc.csv
+Fig. S7,HH100-G/all,CC/mixture_auc,,0.9998712391226848,,computed,raw_results/HH100-G/auc.csv
+Fig. S7,HH100-G/all,MI/ground_truth_auc,,0.9998239559058026,,computed,raw_results/HH100-G/auc.csv
+Fig. S7,HH100-G/all,MI/mixture_auc,,0.9998582266348092,,computed,raw_results/HH100-G/auc.csv
+Fig. S7,HH100-G/all,GC/ground_truth_auc,,0.9998264338826488,,computed,raw_results/HH100-G/auc.csv
+Fig. S7,HH100-G/all,GC/mixture_auc,,0.9998758854420166,,computed,raw_results/HH100-G/auc.csv
+Fig. S7,HH100-G/all,TE/ground_truth_auc,,0.9998247100726688,,computed,raw_results/HH100-G/auc.csv
+Fig. S7,HH100-G/all,TE/mixture_auc,,0.9998658746115314,,computed,raw_results/HH100-G/auc.csv
 Fig. 5A–B,HH100-LN/all,CC/ground_truth_auc,,0.999780605178719,,computed,raw_results/HH100-LN/auc.csv
 Fig. 5A–B,HH100-LN/all,CC/mixture_auc,,0.6863928380269675,,computed,raw_results/HH100-LN/auc.csv
 Fig. 5A–B,HH100-LN/all,MI/ground_truth_auc,,0.999775103804063,,computed,raw_results/HH100-LN/auc.csv
@@ -81,3 +97,19 @@ Fig. 3C,0→2,GC/max_reverse,,6.292818490360355e-08,,pair-mask verification,comp
 Fig. 3C,0→2,TE/peak_delay_ms,,-20.5,,pair-mask verification,comparisons/figure3c_masked.csv
 Fig. 3C,0→2,TE/peak,,6.208642600036285e-08,,pair-mask verification,comparisons/figure3c_masked.csv
 Fig. 3C,0→2,TE/max_reverse,,6.208642600036285e-08,,pair-mask verification,comparisons/figure3c_masked.csv
+Fig. 3A,0→1,CC/relative_span,,0.0001299274141205,,pair-mask verification,comparisons/figure3ab_order_summary.csv
+Fig. 3A,0→1,CC/order_28_vs_1,,1.0000935965595028,,pair-mask verification,comparisons/figure3ab_order_summary.csv
+Fig. 3A,0→1,MI/relative_span,,0.0001258699420011,,pair-mask verification,comparisons/figure3ab_order_summary.csv
+Fig. 3A,0→1,MI/order_28_vs_1,,1.0000922779494716,,pair-mask verification,comparisons/figure3ab_order_summary.csv
+Fig. 3A,0→1,GC/relative_span,,0.0309923553313329,,pair-mask verification,comparisons/figure3ab_order_summary.csv
+Fig. 3A,0→1,GC/order_28_vs_1,,1.0274977868958175,,pair-mask verification,comparisons/figure3ab_order_summary.csv
+Fig. 3A,0→1,TE/relative_span,,0.0343588565015756,,pair-mask verification,comparisons/figure3ab_order_summary.csv
+Fig. 3A,0→1,TE/order_28_vs_1,,1.0331174907713272,,pair-mask verification,comparisons/figure3ab_order_summary.csv
+Fig. 3B,0→1,CC/relative_span,,1.103792705962039,,pair-mask verification,comparisons/figure3ab_order_summary.csv
+Fig. 3B,0→1,CC/order_28_vs_1,,5.726241386976836,,pair-mask verification,comparisons/figure3ab_order_summary.csv
+Fig. 3B,0→1,MI/relative_span,,1.1463690945713112,,pair-mask verification,comparisons/figure3ab_order_summary.csv
+Fig. 3B,0→1,MI/order_28_vs_1,,6.22409982540246,,pair-mask verification,comparisons/figure3ab_order_summary.csv
+Fig. 3B,0→1,GC/relative_span,,1.1027919967597484,,pair-mask verification,comparisons/figure3ab_order_summary.csv
+Fig. 3B,0→1,GC/order_28_vs_1,,5.741902703629413,,pair-mask verification,comparisons/figure3ab_order_summary.csv
+Fig. 3B,0→1,TE/relative_span,,1.144678764974609,,pair-mask verification,comparisons/figure3ab_order_summary.csv
+Fig. 3B,0→1,TE/order_28_vs_1,,6.235197108136178,,pair-mask verification,comparisons/figure3ab_order_summary.csv

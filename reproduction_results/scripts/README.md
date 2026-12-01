@@ -23,3 +23,5 @@ legacy=/workspace/causal4-env/reproduction/bin/python
 `verify_subsets.py benchmark` 逐值验证原版 mask_file 选项。原版的 Figure 4B（前 20 个节点）和 Figure 3C（l=1 的四个有向对）可分别用 `verify_subsets.py figure4b` 和 `verify_subsets.py figure3c` 提前核查。使用相同模拟文件和估计参数，专用输出目录与全矩阵缓存分离。
 
 `verify_subsets.py figure2a` 核对历史 HH10 的六个 Δt 条件，`verify_subsets.py figure3ab` 核对正文所绘的两序对，保留 k/l 全部阶数，24–28 阶逐对估计。
+
+`verify_subsets.py figure3d` 在每个完整 S 工况到达后核查正文描绘的有向对，并更新 figure3d_progress.csv。完整 31 点到齐后运行作者 Fig. 3D 绘图和前 20 点二次拟合。

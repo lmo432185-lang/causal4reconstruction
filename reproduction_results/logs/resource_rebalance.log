@@ -5,3 +5,5 @@ Temporarily paused S7 HH100 index 03, PID 5008
 Temporarily paused full-matrix HH10 delay job, PID 7883
 Resumed S7 PID 4980 when the uniform-condition estimator completed
 Resumed S7 PID 5008 when the uniform-condition estimator completed
+Temporarily paused full HH10 estimator, PID 10533, while published loop is checked
+Temporarily paused full HH10 estimator, PID 10062, while published loop is checked
