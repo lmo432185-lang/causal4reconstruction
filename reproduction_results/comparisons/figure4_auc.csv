@@ -1,0 +1,9 @@
+panel,subset,metric,direct_pairs,pairs,ground_truth_auc,mixture_auc,paper_auc,ground_truth_minus_paper,mixture_minus_paper
+Fig. 4A/S6B,all,CC,2496,9900,1.0,0.9999745686735666,1.0,0.0,-2.5431326433400514e-05
+Fig. 4A/S6B,all,MI,2496,9900,1.0,0.9999643579471087,1.0,0.0,-3.564205289130484e-05
+Fig. 4A/S6B,all,GC,2496,9900,1.0,0.9999766630022275,1.0,0.0,-2.3336997772460677e-05
+Fig. 4A/S6B,all,TE,2496,9900,1.0,0.9999664582725503,1.0,0.0,-3.354172744973738e-05
+Fig. 4B/S6C,first20,CC,87,380,1.0,,1.0,0.0,
+Fig. 4B/S6C,first20,MI,87,380,1.0,,1.0,0.0,
+Fig. 4B/S6C,first20,GC,87,380,1.0,,1.0,0.0,
+Fig. 4B/S6C,first20,TE,87,380,1.0,,1.0,0.0,

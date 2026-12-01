@@ -1,4 +1,16 @@
 experiment,condition,metric,paper_value,observed,difference,status,source
+Fig. 4A/S6B,HH100/all,CC/ground_truth_auc,1.0,1.0,0.0,computed,raw_results/HH100/auc.csv
+Fig. 4A/S6B,HH100/all,CC/mixture_auc,,0.9999745686735666,,computed,raw_results/HH100/auc.csv
+Fig. 4A/S6B,HH100/all,MI/ground_truth_auc,1.0,1.0,0.0,computed,raw_results/HH100/auc.csv
+Fig. 4A/S6B,HH100/all,MI/mixture_auc,,0.9999643579471088,,computed,raw_results/HH100/auc.csv
+Fig. 4A/S6B,HH100/all,GC/ground_truth_auc,1.0,1.0,0.0,computed,raw_results/HH100/auc.csv
+Fig. 4A/S6B,HH100/all,GC/mixture_auc,,0.9999766630022277,,computed,raw_results/HH100/auc.csv
+Fig. 4A/S6B,HH100/all,TE/ground_truth_auc,1.0,1.0,0.0,computed,raw_results/HH100/auc.csv
+Fig. 4A/S6B,HH100/all,TE/mixture_auc,,0.9999664582725504,,computed,raw_results/HH100/auc.csv
+Fig. 4B/S6C,HH100/first20,CC/ground_truth_auc,1.0,1.0,0.0,computed,raw_results/HH100/auc.csv
+Fig. 4B/S6C,HH100/first20,MI/ground_truth_auc,1.0,1.0,0.0,computed,raw_results/HH100/auc.csv
+Fig. 4B/S6C,HH100/first20,GC/ground_truth_auc,1.0,1.0,0.0,computed,raw_results/HH100/auc.csv
+Fig. 4B/S6C,HH100/first20,TE/ground_truth_auc,1.0,1.0,0.0,computed,raw_results/HH100/auc.csv
 Fig. 5C,drifting gratings,AUC (paper caption),0.95,,,blocked: NWB,
 Fig. 5D,static gratings,AUC (paper caption),0.951,,,blocked: NWB,
 Fig. 5E,natural scenes,AUC (paper caption),0.953,,,blocked: NWB,
@@ -13,3 +25,27 @@ Fig. 4B/S6C,HH100/first20,CC/ground_truth_auc,1.0,1.0,0.0,pair-mask verification
 Fig. 4B/S6C,HH100/first20,MI/ground_truth_auc,1.0,1.0,0.0,pair-mask verification,comparisons/figure4b_masked.csv
 Fig. 4B/S6C,HH100/first20,GC/ground_truth_auc,1.0,1.0,0.0,pair-mask verification,comparisons/figure4b_masked.csv
 Fig. 4B/S6C,HH100/first20,TE/ground_truth_auc,1.0,1.0,0.0,pair-mask verification,comparisons/figure4b_masked.csv
+Fig. 3C,0→1,CC/peak_delay_ms,,3.0,,pair-mask verification,comparisons/figure3c_masked.csv
+Fig. 3C,0→1,CC/peak,,4.323289580505418e-06,,pair-mask verification,comparisons/figure3c_masked.csv
+Fig. 3C,0→1,CC/max_reverse,,5.583952795842456e-08,,pair-mask verification,comparisons/figure3c_masked.csv
+Fig. 3C,0→1,MI/peak_delay_ms,,3.0,,pair-mask verification,comparisons/figure3c_masked.csv
+Fig. 3C,0→1,MI/peak,,3.904579804148156e-06,,pair-mask verification,comparisons/figure3c_masked.csv
+Fig. 3C,0→1,MI/max_reverse,,5.6570780226916646e-08,,pair-mask verification,comparisons/figure3c_masked.csv
+Fig. 3C,0→1,GC/peak_delay_ms,,3.0,,pair-mask verification,comparisons/figure3c_masked.csv
+Fig. 3C,0→1,GC/peak,,4.3728555432939936e-06,,pair-mask verification,comparisons/figure3c_masked.csv
+Fig. 3C,0→1,GC/max_reverse,,5.614353690888341e-08,,pair-mask verification,comparisons/figure3c_masked.csv
+Fig. 3C,0→1,TE/peak_delay_ms,,3.0,,pair-mask verification,comparisons/figure3c_masked.csv
+Fig. 3C,0→1,TE/peak,,3.954220052615476e-06,,pair-mask verification,comparisons/figure3c_masked.csv
+Fig. 3C,0→1,TE/max_reverse,,5.687473550453071e-08,,pair-mask verification,comparisons/figure3c_masked.csv
+Fig. 3C,0→2,CC/peak_delay_ms,,-20.5,,pair-mask verification,comparisons/figure3c_masked.csv
+Fig. 3C,0→2,CC/peak,,6.282731873965969e-08,,pair-mask verification,comparisons/figure3c_masked.csv
+Fig. 3C,0→2,CC/max_reverse,,6.282731873965969e-08,,pair-mask verification,comparisons/figure3c_masked.csv
+Fig. 3C,0→2,MI/peak_delay_ms,,-20.5,,pair-mask verification,comparisons/figure3c_masked.csv
+Fig. 3C,0→2,MI/peak,,6.19855474032205e-08,,pair-mask verification,comparisons/figure3c_masked.csv
+Fig. 3C,0→2,MI/max_reverse,,6.19855474032205e-08,,pair-mask verification,comparisons/figure3c_masked.csv
+Fig. 3C,0→2,GC/peak_delay_ms,,-20.5,,pair-mask verification,comparisons/figure3c_masked.csv
+Fig. 3C,0→2,GC/peak,,6.292818490360355e-08,,pair-mask verification,comparisons/figure3c_masked.csv
+Fig. 3C,0→2,GC/max_reverse,,6.292818490360355e-08,,pair-mask verification,comparisons/figure3c_masked.csv
+Fig. 3C,0→2,TE/peak_delay_ms,,-20.5,,pair-mask verification,comparisons/figure3c_masked.csv
+Fig. 3C,0→2,TE/peak,,6.208642600036285e-08,,pair-mask verification,comparisons/figure3c_masked.csv
+Fig. 3C,0→2,TE/max_reverse,,6.208642600036285e-08,,pair-mask verification,comparisons/figure3c_masked.csv

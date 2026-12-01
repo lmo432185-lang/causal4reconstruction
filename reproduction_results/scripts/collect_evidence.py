@@ -77,10 +77,11 @@ def collect_numerical():
             for kind in ("ground_truth_auc", "mixture_auc"):
                 if pd.isna(entry[kind]):
                     continue
+                expected = entry["paper_auc"] if folder.name != "HH100" or kind == "ground_truth_auc" else None
                 rows.append({
                     "experiment": entry["panel"], "condition": folder.name + "/" + entry["subset"],
-                    "metric": entry["metric"] + "/" + kind, "paper_value": entry["paper_auc"],
-                    "observed": entry[kind], "difference": entry[kind.replace("auc", "minus_paper")],
+                    "metric": entry["metric"] + "/" + kind, "paper_value": expected,
+                    "observed": entry[kind], "difference": entry[kind] - expected if expected is not None else None,
                     "status": "computed", "source": str(source.relative_to(RESULTS)),
                 })
         plot_group = figure_folders.get(folder.name)

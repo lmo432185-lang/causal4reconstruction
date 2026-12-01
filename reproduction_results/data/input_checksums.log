@@ -1,0 +1,14 @@
+aeedb2baa1b78c271779d4d9995557800d427ed9
+Main simulation inputs and binary
+1e75c7ca7bbaab6e7f7deaffedc632dc380682431f7e3e44ead3faca66d80815  HH/NetModel_parameters.ini
+a67d1125189706742eec7a05c3a74f86bed4618f861a6fa50994c52fc8a6816a  simulation_parameters_PNAS.yaml
+44ce48ad3de4a25c971c2a9e95b21b279e660d70a82167faa0a6e52b9580dcc0  bin/simHH
+ba0b1bb173a4eb21cc591dd4c547dc4911a70f70486d8da1319ba9fe68e870a6  bin/calCausality
+Historical simulation input and binary
+1e75c7ca7bbaab6e7f7deaffedc632dc380682431f7e3e44ead3faca66d80815  /workspace/causal4-author-5be1d02/HH/NetModel_parameters.ini
+ef6d311c50cd59012a92460bd2eb09f8403c490be44a69bde5b2678dd35f2e70  /workspace/causal4-author-5be1d02/bin/simHH
+Completed spike data
+dfab41ed28a7625472e68fc17d0592b4702677828e2ac4df9966af3ff398e096  reproduction_results/raw_results/HH100_01/EE/N=100/HHU-p=0.25s=0.020f=0.100u=0.100_spike_train.dat
+ef1acffb70d2dd9f206791f8c14c480a024f5b2d829c17e456274679c41d1b30  reproduction_results/raw_results/HH100_00/EE/N=100/HHp=0.25s=0.020f=0.100u=0.100_spike_train.dat
+95a10763d70167bd80fb56a4faf30e7697b2a7e2f21a6b78393171dfbe29e719  reproduction_results/raw_results/HH10_20/EE/N=10/HHp=0.25s=0.020f=0.100u=0.100_spike_train.dat
+639e71a6fac2550a845b86d8b9b28ce7cd1f5dac65cfef620ed32e66d478f19a  reproduction_results/raw_results/HH100_04/EE/N=100/HHLN-p=0.25s=0.020f=0.100u=0.100_spike_train.dat

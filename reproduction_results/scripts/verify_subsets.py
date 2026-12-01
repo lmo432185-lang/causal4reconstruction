@@ -151,8 +151,58 @@ def fig3c():
     figure.savefig(directory / "Figure3C_pair_mask_verification.pdf", bbox_inches="tight", transparent=True)
 
 
+def fig2a():
+    from causal4 import figrc
+    from causal4.utils import Linear_R2
+
+    run = RAW / "author-5be1d02/HH10_20"
+    wait_for_simulation(run)
+    source = run / "EE/N=10"
+    work = RAW / "panel_verification/Figure2A_author-5be1d02"
+    pairs = [(1, 2), (4, 8)]
+    adjacency = np.fromfile(source / "connect_matrix-p=0.250.dat").reshape(10, 10)
+    if not all(adjacency[pre, post] == 1 for pre, post in pairs):
+        raise ValueError("Historical inputs do not contain the original direct pairs")
+    counts = []
+    for dt in (.5, .25, .125, .0625, .03125, .015625):
+        print(f"Checking dt {dt:.6f} ms", flush=True)
+        result = get_pairs(source, work, pairs, N=10, T=1e8, DT=2e5, dt=dt, delay=3, order=(5, 5))
+        counts.append(result.assign(dt=dt))
+    data = pd.concat(counts, ignore_index=True)
+    data.to_csv(work / "causality_Delta_p_by_dt.csv", index=False)
+    figrc.data_path = work
+    figrc.fig_path = RESULTS / "figures/Figure_2"
+    figrc.fig_path.mkdir(parents=True, exist_ok=True)
+
+    author_analysis = ROOT / "code4data/param_scan_HH10.py"
+    author_lines = author_analysis.read_text().splitlines(keepends=True)
+    scope = {"data_scan_dt": data, "pm_causal": {"order": (5, 5)}}
+    for first, last in ((1, 58), (117, 129)):
+        block = "\n" * (first - 1) + "".join(author_lines[first - 1:last])
+        exec(compile(block, str(author_analysis), "exec"), scope)
+
+    paper_plot = ROOT / "manuscript_figs/Figure2.py"
+    plot_code = "".join(paper_plot.read_text().splitlines(keepends=True)[:34])
+    plot_scope = {}
+    exec(compile(plot_code, str(paper_plot), "exec"), plot_scope)
+    plot_scope["ax"][1].remove()
+    plot_scope["fig"].savefig(figrc.fig_path / "Figure2A_pair_mask_verification.pdf", bbox_inches="tight")
+    x = np.log10(scope["dt"])
+    rows = []
+    for relation, order, residual in zip(
+        ("2TDMI-TDCC²", "GC-TDCC²", "2TE-2TDMI", "GC-2TE"), (2, 3, 3, 2), scope["residues"]
+    ):
+        y = np.log10(residual)
+        fitted = np.polyfit(x, y, 1)
+        rows.append({"metric": relation, "slope": fitted[0], "paper_order": order,
+                     "r_squared": Linear_R2(x, y, fitted), "paper_r_squared_gt": 0.998})
+    output = pd.DataFrame(rows)
+    output.to_csv(RESULTS / "comparisons/figure2a_masked.csv", index=False)
+    print(output.to_string(index=False), flush=True)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("panel", choices=("benchmark", "figure4b", "figure3c"))
+    parser.add_argument("panel", choices=("benchmark", "figure4b", "figure3c", "figure2a"))
     args = parser.parse_args()
-    {"benchmark": check_benchmark, "figure4b": fig4b, "figure3c": fig3c}[args.panel]()
+    {"benchmark": check_benchmark, "figure4b": fig4b, "figure3c": fig3c, "figure2a": fig2a}[args.panel]()
