@@ -11,6 +11,14 @@ Fig. 4B/S6C,HH100/first20,CC/ground_truth_auc,1.0,1.0,0.0,computed,raw_results/H
 Fig. 4B/S6C,HH100/first20,MI/ground_truth_auc,1.0,1.0,0.0,computed,raw_results/HH100/auc.csv
 Fig. 4B/S6C,HH100/first20,GC/ground_truth_auc,1.0,1.0,0.0,computed,raw_results/HH100/auc.csv
 Fig. 4B/S6C,HH100/first20,TE/ground_truth_auc,1.0,1.0,0.0,computed,raw_results/HH100/auc.csv
+Fig. S7,HH100-LN-Song2005/all,CC/ground_truth_auc,,0.8988450527003727,,computed,raw_results/HH100-LN-Song2005/auc.csv
+Fig. S7,HH100-LN-Song2005/all,CC/mixture_auc,,0.638249412914814,,computed,raw_results/HH100-LN-Song2005/auc.csv
+Fig. S7,HH100-LN-Song2005/all,MI/ground_truth_auc,,0.8976273964258201,,computed,raw_results/HH100-LN-Song2005/auc.csv
+Fig. S7,HH100-LN-Song2005/all,MI/mixture_auc,,0.9518551931964973,,computed,raw_results/HH100-LN-Song2005/auc.csv
+Fig. S7,HH100-LN-Song2005/all,GC/ground_truth_auc,,0.8988273297790166,,computed,raw_results/HH100-LN-Song2005/auc.csv
+Fig. S7,HH100-LN-Song2005/all,GC/mixture_auc,,0.6388080796452027,,computed,raw_results/HH100-LN-Song2005/auc.csv
+Fig. S7,HH100-LN-Song2005/all,TE/ground_truth_auc,0.9,0.8976294434501713,-0.0023705565498287617,computed,raw_results/HH100-LN-Song2005/auc.csv
+Fig. S7,HH100-LN-Song2005/all,TE/mixture_auc,0.9,0.9528920980619504,0.05289209806195039,computed,raw_results/HH100-LN-Song2005/auc.csv
 Fig. 5C,drifting gratings,AUC (paper caption),0.95,,,blocked: NWB,
 Fig. 5D,static gratings,AUC (paper caption),0.951,,,blocked: NWB,
 Fig. 5E,natural scenes,AUC (paper caption),0.953,,,blocked: NWB,
