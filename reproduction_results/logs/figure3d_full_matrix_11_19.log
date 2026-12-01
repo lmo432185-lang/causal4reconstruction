@@ -1,0 +1,90 @@
+START (11, 1, 1, 0.5, 3.0)
+Initialize new run ...
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/HH10_11/EE/N=10//TGIC2.0-K=1_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.011f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 59.086 s (CPU time: 56.967 s)
+>> >> estimation time:    0.001 s (CPU time: 0.001 s)
+>> >> total time:         59.087 s (CPU time: 56.967 s)
+COMPLETE (11, 1, 1, 0.5, 3.0): TGIC2.0-K=1_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.011f=0.100u=0.100.dat
+START (12, 1, 1, 0.5, 3.0)
+Initialize new run ...
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/HH10_12/EE/N=10//TGIC2.0-K=1_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.012f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 55.742 s (CPU time: 55.485 s)
+>> >> estimation time:    0.000 s (CPU time: 0.000 s)
+>> >> total time:         55.742 s (CPU time: 55.486 s)
+COMPLETE (12, 1, 1, 0.5, 3.0): TGIC2.0-K=1_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.012f=0.100u=0.100.dat
+START (13, 1, 1, 0.5, 3.0)
+Initialize new run ...
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/HH10_13/EE/N=10//TGIC2.0-K=1_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.013f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 59.555 s (CPU time: 57.244 s)
+>> >> estimation time:    0.000 s (CPU time: 0.000 s)
+>> >> total time:         59.556 s (CPU time: 57.244 s)
+COMPLETE (13, 1, 1, 0.5, 3.0): TGIC2.0-K=1_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.013f=0.100u=0.100.dat
+START (14, 1, 1, 0.5, 3.0)
+Initialize new run ...
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/HH10_14/EE/N=10//TGIC2.0-K=1_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.014f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 52.754 s (CPU time: 52.681 s)
+>> >> estimation time:    0.001 s (CPU time: 0.001 s)
+>> >> total time:         52.754 s (CPU time: 52.682 s)
+COMPLETE (14, 1, 1, 0.5, 3.0): TGIC2.0-K=1_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.014f=0.100u=0.100.dat
+START (15, 1, 1, 0.5, 3.0)
+Initialize new run ...
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/HH10_15/EE/N=10//TGIC2.0-K=1_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.015f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 52.286 s (CPU time: 52.268 s)
+>> >> estimation time:    0.001 s (CPU time: 0.001 s)
+>> >> total time:         52.287 s (CPU time: 52.269 s)
+COMPLETE (15, 1, 1, 0.5, 3.0): TGIC2.0-K=1_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.015f=0.100u=0.100.dat
+START (16, 1, 1, 0.5, 3.0)
+Initialize new run ...
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/HH10_16/EE/N=10//TGIC2.0-K=1_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.016f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 52.159 s (CPU time: 52.136 s)
+>> >> estimation time:    0.001 s (CPU time: 0.001 s)
+>> >> total time:         52.160 s (CPU time: 52.136 s)
+COMPLETE (16, 1, 1, 0.5, 3.0): TGIC2.0-K=1_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.016f=0.100u=0.100.dat
+START (17, 1, 1, 0.5, 3.0)
+Initialize new run ...
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/HH10_17/EE/N=10//TGIC2.0-K=1_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.017f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 63.141 s (CPU time: 55.970 s)
+>> >> estimation time:    0.024 s (CPU time: 0.001 s)
+>> >> total time:         63.165 s (CPU time: 55.971 s)
+COMPLETE (17, 1, 1, 0.5, 3.0): TGIC2.0-K=1_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.017f=0.100u=0.100.dat
+START (18, 1, 1, 0.5, 3.0)
+Initialize new run ...
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/HH10_18/EE/N=10//TGIC2.0-K=1_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.018f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 71.585 s (CPU time: 58.329 s)
+>> >> estimation time:    0.001 s (CPU time: 0.001 s)
+>> >> total time:         71.586 s (CPU time: 58.329 s)
+COMPLETE (18, 1, 1, 0.5, 3.0): TGIC2.0-K=1_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.018f=0.100u=0.100.dat
+START (19, 1, 1, 0.5, 3.0)
+Initialize new run ...
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/HH10_19/EE/N=10//TGIC2.0-K=1_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.019f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 70.846 s (CPU time: 56.543 s)
+>> >> estimation time:    0.001 s (CPU time: 0.001 s)
+>> >> total time:         70.847 s (CPU time: 56.544 s)
+COMPLETE (19, 1, 1, 0.5, 3.0): TGIC2.0-K=1_1bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.019f=0.100u=0.100.dat

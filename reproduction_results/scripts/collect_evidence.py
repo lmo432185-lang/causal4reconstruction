@@ -143,7 +143,9 @@ def collect_numerical():
                     "status": "pair-mask verification",
                     "source": str(verification.relative_to(RESULTS)),
                 })
-    verification = COMPARISONS / "figure3d_masked.csv"
+    verification = COMPARISONS / "figure3d.csv"
+    if not verification.is_file():
+        verification = COMPARISONS / "figure3d_masked.csv"
     if not verification.is_file():
         verification = COMPARISONS / "figure3d_fit_first20.csv"
     if verification.is_file():
@@ -152,7 +154,7 @@ def collect_numerical():
                 rows.append({
                     "experiment": "Fig. 3D", "condition": "0→1; first 20 strengths",
                     "metric": key, "observed": entry[key],
-                    "status": "pair-mask verification",
+                    "status": "full matrix" if verification.name == "figure3d.csv" else "pair-mask verification",
                     "source": str(verification.relative_to(RESULTS)),
                 })
     columns = ["experiment", "condition", "metric", "paper_value", "observed", "difference", "status", "source"]
