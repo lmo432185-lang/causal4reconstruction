@@ -143,6 +143,16 @@ def collect_numerical():
                     "status": "pair-mask verification",
                     "source": str(verification.relative_to(RESULTS)),
                 })
+    verification = COMPARISONS / "figure3d_masked.csv"
+    if verification.is_file():
+        for entry in pd.read_csv(verification).to_dict("records"):
+            for key in ("quadratic_coefficient", "intercept", "r_squared"):
+                rows.append({
+                    "experiment": "Fig. 3D", "condition": "0→1; first 20 strengths",
+                    "metric": key, "observed": entry[key],
+                    "status": "pair-mask verification",
+                    "source": str(verification.relative_to(RESULTS)),
+                })
     columns = ["experiment", "condition", "metric", "paper_value", "observed", "difference", "status", "source"]
     pd.DataFrame(rows, columns=columns).to_csv(COMPARISONS / "numerical_comparison.csv", index=False)
 

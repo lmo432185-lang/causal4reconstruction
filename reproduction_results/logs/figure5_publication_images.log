@@ -1,0 +1,10 @@
+page   num  type   width height color comp bpc  enc interp  object ID x-ppi y-ppi size ratio
+--------------------------------------------------------------------------------------------
+   7     0 image     271   272  icc     3   8  image  no       292  0  1000  1000 67.1K  31%
+   7     1 image     271   271  icc     3   8  image  no       289  0  1000  1000 66.9K  31%
+   7     2 image     271   270  icc     3   8  image  no       290  0  1000  1000  115K  54%
+   7     3 image     271   271  icc     3   8  image  no       297  0  1000  1000 63.5K  30%
+fd159ab7b2505ca47a5f99553a48c568e0828e394dbd7de089e392acc8a1096e  reproduction_results/raw_results/figure5_publication_assets/drifting_gratings.png
+09581e5fc616b64075dad7c1d4e995421588835d43b81fd736394a52ed12deb5  reproduction_results/raw_results/figure5_publication_assets/natural_movie.png
+c3ec1fa41ee8d7f5456ec142d107b5624dce212a2e808bb07527ad6d0d029e53  reproduction_results/raw_results/figure5_publication_assets/natural_scenes.png
+a658f7105cebe96b0f438a9d6d6515e0e6d57faed5c08442110e6c5f62376c35  reproduction_results/raw_results/figure5_publication_assets/static_gratings.png

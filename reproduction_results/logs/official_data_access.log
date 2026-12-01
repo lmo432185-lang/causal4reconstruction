@@ -23,3 +23,9 @@ https://api.brain-map.org/api/v2/data/WellKnownFile/query.json?criteria=well_kno
 curl: (56) CONNECT tunnel failed, response 403
 http=000 bytes=0
 curl_status=56
+
+Publisher link embedded in the supplied PDF
+https://www.pnas.org/lookup/suppl/doi:10.1073/pnas.2305297121/-/DCSupplemental
+curl: (56) CONNECT tunnel failed, response 403
+http=000 bytes=0
+curl_status=56

@@ -7,3 +7,5 @@ Resumed S7 PID 4980 when the uniform-condition estimator completed
 Resumed S7 PID 5008 when the uniform-condition estimator completed
 Temporarily paused full HH10 estimator, PID 10533, while published loop is checked
 Temporarily paused full HH10 estimator, PID 10062, while published loop is checked
+Postponed full-matrix PID 12691 to allocate CPU to the 31-point coupling scan
+Postponed full-matrix PID 10062 to allocate CPU to the 31-point coupling scan

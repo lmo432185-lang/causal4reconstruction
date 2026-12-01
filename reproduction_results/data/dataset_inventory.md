@@ -12,6 +12,6 @@
 | Allen session 715093703 | Allen Brain Observatory，作者指定官方 API，NWB/HDF5 | 1 个会话，884 记录单元，SNR>4 且四刺激筛后率 ≥0.08 Hz 的单元数论文为 156；各刺激约 10⁶ ms | Fig. 5C–G，S9 | 当前 0 个，0 字节；API 域名未获运行实例允许。作者下载脚本含全库约 1.5 TB 下载段，论文对应单会话段 |
 | 连续/同步/相关输入 HH、FN、ML、Izhikevich、LIF、E/I | 模拟，正文 Materials and Methods 与 SI 引用 | 正文报告部分模型参数；逐图网络、时长及扫描条件待 SI 核对 | S1、S8、S11–S20 等 | 未发现原始发布数据或全部指定实验缓存。保留作者模型文件，未生成替代数据 |
 
-Fig. 5 的原始绘图还读取 drifting_gratings.png、static_gratings.png、natural_scenes.png、natural_movie.png。项目未提供这四张图或可核实的对应生成单元。
+Fig. 5 的原始绘图还读取 drifting_gratings.png、static_gratings.png、natural_scenes.png、natural_movie.png。仓库没有它们的源 PNG。已从用户提供的论文第 7 页提取作者发布的四张嵌入图，与 C–F 的刺激顺序一致。文件仅保存在 `raw_results/figure5_publication_assets/`，四张均通过 Matplotlib 读图验证。物理数据仍需原始 NWB。嵌入图的对象 ID 为 292、289、290、297，文件校验值由 [figure5_publication_images.log](../logs/figure5_publication_images.log) 记录。
 
 作者 HH 保存程序在 0.2 ms 积分步内按单元编号写出。短测试证实同一步里相邻记录可逆序，实际文件核验允许这一已观察行为，并记录计数。C++ 计算直接读取原始记录顺序。
