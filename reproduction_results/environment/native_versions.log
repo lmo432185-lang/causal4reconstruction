@@ -1,0 +1,15 @@
+Linux x86_64
+g++ (Debian 14.2.0-19) 14.2.0
+GNU Make 4.4.1
+400000 100000
+34359738368
+Filesystem      Size  Used Avail Use% Mounted on
+overlay          63G  3.3G   57G   6% /workspace
+	linux-vdso.so.1 (0x00007f35734d2000)
+	libboost_program_options.so.1.83.0 => /workspace/causal4-env/native/usr/lib/x86_64-linux-gnu/libboost_program_options.so.1.83.0 (0x00007f3573420000)
+	libstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007f3573197000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007f35730a7000)
+	libgomp.so.1 => /lib/x86_64-linux-gnu/libgomp.so.1 (0x00007f3573052000)
+	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007f3573023000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007f3572e2f000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007f35734d4000)

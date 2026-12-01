@@ -1,0 +1,11 @@
+save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/benchmark/N=100/EE/N=100//TGIC2.0-K=1_1bin=0.50delay=3.00T=2.00e+04-HHp=0.25s=0.020f=0.100u=0.100.dat
+
+Tmax=2.00e+04 L=4.00e+04
+
+>> preprocessing time: 1.053 s (CPU time: 1.402 s)
+>> estimation time:    0.033 s (CPU time: 0.039 s)
+>> total time:         1.085 s (CPU time: 1.441 s)
+
+real	0m1.093s
+user	0m1.403s
+sys	0m0.043s

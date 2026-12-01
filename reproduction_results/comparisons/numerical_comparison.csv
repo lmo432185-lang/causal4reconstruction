@@ -1,0 +1,15 @@
+experiment,condition,metric,paper_value,observed,difference,status,source
+Fig. 5C,drifting gratings,AUC (paper caption),0.95,,,blocked: NWB,
+Fig. 5D,static gratings,AUC (paper caption),0.951,,,blocked: NWB,
+Fig. 5E,natural scenes,AUC (paper caption),0.953,,,blocked: NWB,
+Fig. 5F,natural movie,AUC (paper caption),0.967,,,blocked: NWB,
+Fig. 5G,D/S,TE similarity,0.79,,,blocked: NWB,
+Fig. 5G,D/Scene,TE similarity,0.76,,,blocked: NWB,
+Fig. 5G,S/Scene,TE similarity,0.82,,,blocked: NWB,
+Fig. 5G,D/Movie,TE similarity,0.77,,,blocked: NWB,
+Fig. 5G,S/Movie,TE similarity,0.75,,,blocked: NWB,
+Fig. 5G,Scene/Movie,TE similarity,0.79,,,blocked: NWB,
+Fig. 4B/S6C,HH100/first20,CC/ground_truth_auc,1.0,1.0,0.0,pair-mask verification,comparisons/figure4b_masked.csv
+Fig. 4B/S6C,HH100/first20,MI/ground_truth_auc,1.0,1.0,0.0,pair-mask verification,comparisons/figure4b_masked.csv
+Fig. 4B/S6C,HH100/first20,GC/ground_truth_auc,1.0,1.0,0.0,pair-mask verification,comparisons/figure4b_masked.csv
+Fig. 4B/S6C,HH100/first20,TE/ground_truth_auc,1.0,1.0,0.0,pair-mask verification,comparisons/figure4b_masked.csv

@@ -1,0 +1,22 @@
+Initialize new run ...
+>> mask on, and mask_size=380
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure4B//TGIC2.0-K=1_1bin=0.50delay=3.00T=1.00e+07-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+07 L=2.00e+07
+>> 
+>> >> preprocessing time: 68.114 s (CPU time: 35.310 s)
+>> >> estimation time:    0.002 s (CPU time: 0.002 s)
+>> >> total time:         68.116 s (CPU time: 35.312 s)
+>> matching: dense connectivity matrix.
+/workspace/causal4reconstruction/causal4/utils.py:536: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  data_match['connection'].fillna(0, inplace=True)
+metric  pairs  direct_pairs  observed_auc  paper_auc  difference
+    CC    380            87           1.0        1.0         0.0
+    MI    380            87           1.0        1.0         0.0
+    GC    380            87           1.0        1.0         0.0
+    TE    380            87           1.0        1.0         0.0

@@ -1,0 +1,25 @@
+Attached paper
+Title:           Causal connectivity measures for pulse-output network reconstruction: Analysis and applications
+Pages:           12
+File size:       4854736 bytes
+0 embedded files
+
+https://www.pnas.org/doi/suppl/10.1073/pnas.2305297121/suppl_file/pnas.2305297121.sapp.pdf
+curl: (56) CONNECT tunnel failed, response 403
+http=000 bytes=0
+curl_status=56
+
+https://pmc.ncbi.nlm.nih.gov/?term=10.1073%2Fpnas.2305297121
+curl: (56) CONNECT tunnel failed, response 403
+http=000 bytes=0
+curl_status=56
+
+https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1073%2Fpnas.2305297121&format=json
+curl: (56) CONNECT tunnel failed, response 403
+http=000 bytes=0
+curl_status=56
+
+https://api.brain-map.org/api/v2/data/WellKnownFile/query.json?criteria=well_known_file_type%5Bname%24eq%27EcephysNwb%27%5D%2C%5Battachable_id%24eq715093703%5D
+curl: (56) CONNECT tunnel failed, response 403
+http=000 bytes=0
+curl_status=56

@@ -1,0 +1,9 @@
+make: Entering directory '/workspace/causal4-author-5be1d02'
+g++ --std=c++11 -w -I include -isystem /workspace/causal4-env/native/usr/include -O2 HH/main.cpp -o bin/simHH -L/workspace/causal4-env/native/usr/lib/x86_64-linux-gnu -Wl,-rpath,/workspace/causal4-env/native/usr/lib/x86_64-linux-gnu -lboost_program_options -fopenmp
+make: Leaving directory '/workspace/causal4-author-5be1d02'
+f = (E : 0.100, I : 0.100)
+T_Max=2.00e+04 dt=0.200
+file:NE=10\HHp=0.25s=0.020f=0.100u=0.100
+mean rate (Hz) = 12.29 (E : 12.285, I : -nan)
+Total time = 0.265s 
+

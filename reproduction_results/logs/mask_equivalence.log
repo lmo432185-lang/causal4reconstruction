@@ -1,0 +1,10 @@
+Initialize new run ...
+>> mask on, and mask_size=380
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/benchmark/mask_equivalence//TGIC2.0-K=1_1bin=0.50delay=3.00T=2.00e+04-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=2.00e+04 L=4.00e+04
+>> 
+>> >> preprocessing time: 0.166 s (CPU time: 0.099 s)
+>> >> estimation time:    0.005 s (CPU time: 0.006 s)
+>> >> total time:         0.171 s (CPU time: 0.104 s)
+Exact equality for all 380 represented rows and 13 fields

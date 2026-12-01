@@ -1,0 +1,5 @@
+metric,pairs,direct_pairs,observed_auc,paper_auc,difference
+CC,380,87,1.0,1.0,0.0
+MI,380,87,1.0,1.0,0.0
+GC,380,87,1.0,1.0,0.0
+TE,380,87,1.0,1.0,0.0

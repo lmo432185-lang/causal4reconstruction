@@ -1,0 +1,20 @@
+f = (E : 0.100, I : 0.100)
+T_Max=2.00e+04 dt=0.200
+file:NE=10\HHp=0.25s=0.020f=0.100u=0.100
+mean rate (Hz) = 12.21 (E : 12.205, I : -nan)
+Total time = 0.176s 
+
+
+real	0m0.181s
+user	0m0.173s
+sys	0m0.008s
+f = (E : 0.100, I : 0.100)
+T_Max=2.00e+04 dt=0.200
+file:NE=100\HHp=0.25s=0.020f=0.100u=0.100
+mean rate (Hz) = 15.47 (E : 15.475, I : -nan)
+Total time = 1.642s 
+
+
+real	0m1.656s
+user	0m1.617s
+sys	0m0.032s
