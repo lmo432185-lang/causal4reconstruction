@@ -1,0 +1,9 @@
+Full-duration HH10: exact equality at dt=0.5 ms for both represented pairs and all 17 fields
+      dt  Delta_p      dp1
+0.500000 0.258984 0.002182
+0.250000 0.308964 0.001036
+0.125000 0.326515 0.000561
+0.062500 0.331084 0.000232
+0.031250 0.315929 0.000097
+0.015625 0.315929 0.000054
+Delta_p relative span: 0.23290658977633852

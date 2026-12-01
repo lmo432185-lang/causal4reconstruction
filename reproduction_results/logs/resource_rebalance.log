@@ -1,0 +1,7 @@
+Temporarily paused HH10 S index 00, PID 5569
+Temporarily paused HH10 S index 01, PID 5593
+Temporarily paused S7 HH100 index 02, PID 4980
+Temporarily paused S7 HH100 index 03, PID 5008
+Temporarily paused full-matrix HH10 delay job, PID 7883
+Resumed S7 PID 4980 when the uniform-condition estimator completed
+Resumed S7 PID 5008 when the uniform-condition estimator completed

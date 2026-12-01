@@ -1,0 +1,18 @@
+Initialize new run ...
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/benchmark/author-5be1d02/EE/N=10//TGIC2.0-K=5_5bin=0.50delay=3.00T=2.00e+04-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=2.00e+04 L=4.00e+04
+>> 
+>> >> preprocessing time: 0.110 s (CPU time: 0.031 s)
+>> >> estimation time:    0.015 s (CPU time: 0.003 s)
+>> >> total time:         0.125 s (CPU time: 0.034 s)
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/benchmark/mask_equivalence_k5l5//TGIC2.0-K=5_5bin=0.50delay=3.00T=2.00e+04-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=2.00e+04 L=4.00e+04
+>> 
+>> >> preprocessing time: 0.002 s (CPU time: 0.002 s)
+>> >> estimation time:    0.010 s (CPU time: 0.002 s)
+>> >> total time:         0.012 s (CPU time: 0.004 s)
+Historical HH10, order k=l=5: exact equality for 2 pairs and 17 fields.

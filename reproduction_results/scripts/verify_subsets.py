@@ -201,8 +201,52 @@ def fig2a():
     print(output.to_string(index=False), flush=True)
 
 
+def fig3ab():
+    from causal4 import figrc
+    run = RAW / "HH10_20"
+    wait_for_simulation(run)
+    source = run / "EE/N=10"
+    work = RAW / "panel_verification/Figure3AB"
+    directions = [(0, 1), (1, 0)]
+    orders = list(dict.fromkeys(pair for order in range(1, 29) for pair in ((order, 1), (1, order))))
+    common = dict(N=10, T=1e8, DT=2e5, dt=.5, delay=3)
+    columns = ["pre_id", "post_id", *MEASURES.values()]
+    counts = []
+    for k, l in orders:
+        print(f"Checking (k,l)=({k},{l})", flush=True)
+        if max(k, l) >= 24:
+            # Limit the original dense allocation to one pair at a time.
+            pair_frames = [
+                get_pairs(source, work / f"{i}to{j}", [(i, j)], order=(k, l), **common)
+                for i, j in directions
+            ]
+            estimates = pd.concat(pair_frames, ignore_index=True)
+        else:
+            estimates = get_pairs(source, work, directions, order=(k, l), **common)
+        counts.append(estimates[columns].assign(k=k, l=l))
+    values = pd.concat(counts, ignore_index=True)
+    if len(values) != 110 or not np.isfinite(values[list(MEASURES.values())].to_numpy()).all():
+        raise ValueError("Incomplete HH10 k/l panel verification")
+    values.to_pickle(work / "HH10_scan_kl.pkl")
+    values.to_csv(RESULTS / "comparisons/figure3ab_masked.csv", index=False)
+    figrc.data_path = work
+    figrc.fig_path = RESULTS / "figures/Figure_3"
+    figrc.fig_path.mkdir(parents=True, exist_ok=True)
+    script = ROOT / "manuscript_figs/Figure3.py"
+    block = "".join(script.read_text().splitlines(keepends=True)[:47])
+    block = block.replace("& data['k']==1", "& (data['k']==1)")
+    scope = {}
+    exec(compile(block, str(script), "exec"), scope)
+    for axes in scope["ax"][1]:
+        axes.remove()
+    for axes, label in zip(scope["ax"][0], "AB"):
+        axes.text(-.2, 1.08, label, transform=axes.transAxes, fontsize=24)
+    scope["fig"].savefig(figrc.fig_path / "Figure3AB_pair_mask_verification.pdf",
+                        bbox_inches="tight", transparent=True)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("panel", choices=("benchmark", "figure4b", "figure3c", "figure2a"))
+    parser.add_argument("panel", choices=("benchmark", "figure4b", "figure3c", "figure2a", "figure3ab"))
     args = parser.parse_args()
-    {"benchmark": check_benchmark, "figure4b": fig4b, "figure3c": fig3c, "figure2a": fig2a}[args.panel]()
+    {"benchmark": check_benchmark, "figure4b": fig4b, "figure3c": fig3c, "figure2a": fig2a, "figure3ab": fig3ab}[args.panel]()

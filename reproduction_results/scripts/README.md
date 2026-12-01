@@ -21,3 +21,5 @@ legacy=/workspace/causal4-env/reproduction/bin/python
 上列命令会复用正确大小的已有估计缓存，不覆盖未验证的模拟。每个模拟和每组估计有独立日志。运行中产生的脉冲文件用于监测进度，完整参数结论以正常退出、数据验证、论文数值核对三项记录为准。
 
 `verify_subsets.py benchmark` 逐值验证原版 mask_file 选项。原版的 Figure 4B（前 20 个节点）和 Figure 3C（l=1 的四个有向对）可分别用 `verify_subsets.py figure4b` 和 `verify_subsets.py figure3c` 提前核查。使用相同模拟文件和估计参数，专用输出目录与全矩阵缓存分离。
+
+`verify_subsets.py figure2a` 核对历史 HH10 的六个 Δt 条件，`verify_subsets.py figure3ab` 核对正文所绘的两序对，保留 k/l 全部阶数，24–28 阶逐对估计。

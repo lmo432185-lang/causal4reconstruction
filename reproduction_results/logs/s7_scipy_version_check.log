@@ -1,0 +1,19 @@
+Independent SciPy version: 1.12.0
+TGIC2.0-K=1_1bin=0.50delay=3.00T=1.00e+07-HHU-p=0.25s=0.020f=0.100u=0.100.dat
+>> matching: dense connectivity matrix.
+panel,subset,metric,direct_pairs,pairs,ground_truth_auc,mixture_auc,paper_auc,ground_truth_minus_paper,mixture_minus_paper
+Fig. S7,all,CC,2502,9900,0.966612381897672,0.9982690183456157,,,
+Fig. S7,all,MI,2502,9900,0.966466567216624,0.6494387992451274,,,
+Fig. S7,all,GC,2502,9900,0.9666636520467324,0.9982323155851855,,,
+Fig. S7,all,TE,2502,9900,0.9665211329179425,0.6509778386091423,,,
+
+TGIC2.0-K=1_1bin=0.50delay=3.00T=1.00e+07-HHLN-p=0.25s=0.020f=0.100u=0.100.dat
+>> matching: dense connectivity matrix.
+panel,subset,metric,direct_pairs,pairs,ground_truth_auc,mixture_auc,paper_auc,ground_truth_minus_paper,mixture_minus_paper
+Fig. S7,all,CC,2513,9900,0.8988450527003727,0.6382494101254194,,,
+Fig. S7,all,MI,2513,9900,0.8976273964258201,0.951855213127663,,,
+Fig. S7,all,GC,2513,9900,0.8988273297790166,0.6388080779353165,,,
+Fig. S7,all,TE,2513,9900,0.8976294434501713,0.9528920776877842,0.9,-0.0023705565498287617,0.052892077687784145
+
+HH100-U max absolute difference in fitted AUC: 9.765890318647052e-10
+HH100-LN-Song2005 max absolute difference in fitted AUC: 2.037416624300903e-08

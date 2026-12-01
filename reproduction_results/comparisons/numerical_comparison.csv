@@ -11,6 +11,14 @@ Fig. 4B/S6C,HH100/first20,CC/ground_truth_auc,1.0,1.0,0.0,computed,raw_results/H
 Fig. 4B/S6C,HH100/first20,MI/ground_truth_auc,1.0,1.0,0.0,computed,raw_results/HH100/auc.csv
 Fig. 4B/S6C,HH100/first20,GC/ground_truth_auc,1.0,1.0,0.0,computed,raw_results/HH100/auc.csv
 Fig. 4B/S6C,HH100/first20,TE/ground_truth_auc,1.0,1.0,0.0,computed,raw_results/HH100/auc.csv
+Fig. 5A–B,HH100-LN/all,CC/ground_truth_auc,,0.999780605178719,,computed,raw_results/HH100-LN/auc.csv
+Fig. 5A–B,HH100-LN/all,CC/mixture_auc,,0.6863928380269675,,computed,raw_results/HH100-LN/auc.csv
+Fig. 5A–B,HH100-LN/all,MI/ground_truth_auc,,0.999775103804063,,computed,raw_results/HH100-LN/auc.csv
+Fig. 5A–B,HH100-LN/all,MI/mixture_auc,,0.9988454706804684,,computed,raw_results/HH100-LN/auc.csv
+Fig. 5A–B,HH100-LN/all,GC/ground_truth_auc,,0.9997841810722454,,computed,raw_results/HH100-LN/auc.csv
+Fig. 5A–B,HH100-LN/all,GC/mixture_auc,,0.998849876025337,,computed,raw_results/HH100-LN/auc.csv
+Fig. 5A–B,HH100-LN/all,TE/ground_truth_auc,0.997,0.999779504903788,0.002779504903787977,computed,raw_results/HH100-LN/auc.csv
+Fig. 5A–B,HH100-LN/all,TE/mixture_auc,0.997,0.9988635933417098,0.0018635933417098238,computed,raw_results/HH100-LN/auc.csv
 Fig. S7,HH100-LN-Song2005/all,CC/ground_truth_auc,,0.8988450527003727,,computed,raw_results/HH100-LN-Song2005/auc.csv
 Fig. S7,HH100-LN-Song2005/all,CC/mixture_auc,,0.638249412914814,,computed,raw_results/HH100-LN-Song2005/auc.csv
 Fig. S7,HH100-LN-Song2005/all,MI/ground_truth_auc,,0.8976273964258201,,computed,raw_results/HH100-LN-Song2005/auc.csv
@@ -19,6 +27,14 @@ Fig. S7,HH100-LN-Song2005/all,GC/ground_truth_auc,,0.8988273297790166,,computed,
 Fig. S7,HH100-LN-Song2005/all,GC/mixture_auc,,0.6388080796452027,,computed,raw_results/HH100-LN-Song2005/auc.csv
 Fig. S7,HH100-LN-Song2005/all,TE/ground_truth_auc,0.9,0.8976294434501713,-0.0023705565498287617,computed,raw_results/HH100-LN-Song2005/auc.csv
 Fig. S7,HH100-LN-Song2005/all,TE/mixture_auc,0.9,0.9528920980619504,0.05289209806195039,computed,raw_results/HH100-LN-Song2005/auc.csv
+Fig. S7,HH100-U/all,CC/ground_truth_auc,,0.966612381897672,,computed,raw_results/HH100-U/auc.csv
+Fig. S7,HH100-U/all,CC/mixture_auc,,0.9982690182942964,,computed,raw_results/HH100-U/auc.csv
+Fig. S7,HH100-U/all,MI/ground_truth_auc,,0.966466567216624,,computed,raw_results/HH100-U/auc.csv
+Fig. S7,HH100-U/all,MI/mixture_auc,,0.6494387993323918,,computed,raw_results/HH100-U/auc.csv
+Fig. S7,HH100-U/all,GC/ground_truth_auc,,0.9666636520467324,,computed,raw_results/HH100-U/auc.csv
+Fig. S7,HH100-U/all,GC/mixture_auc,,0.9982323155982592,,computed,raw_results/HH100-U/auc.csv
+Fig. S7,HH100-U/all,TE/ground_truth_auc,,0.9665211329179424,,computed,raw_results/HH100-U/auc.csv
+Fig. S7,HH100-U/all,TE/mixture_auc,,0.6509778376325532,,computed,raw_results/HH100-U/auc.csv
 Fig. 5C,drifting gratings,AUC (paper caption),0.95,,,blocked: NWB,
 Fig. 5D,static gratings,AUC (paper caption),0.951,,,blocked: NWB,
 Fig. 5E,natural scenes,AUC (paper caption),0.953,,,blocked: NWB,
@@ -29,6 +45,14 @@ Fig. 5G,S/Scene,TE similarity,0.82,,,blocked: NWB,
 Fig. 5G,D/Movie,TE similarity,0.77,,,blocked: NWB,
 Fig. 5G,S/Movie,TE similarity,0.75,,,blocked: NWB,
 Fig. 5G,Scene/Movie,TE similarity,0.79,,,blocked: NWB,
+Fig. 2A,2TDMI-TDCC²,slope,2.0,1.8639481579748216,-0.1360518420251784,pair-mask verification,comparisons/figure2a_masked.csv
+Fig. 2A,2TDMI-TDCC²,r_squared,0.998,0.99048626206669,-0.007513737933310005,pair-mask verification,comparisons/figure2a_masked.csv
+Fig. 2A,GC-TDCC²,slope,3.0,2.916408345757564,-0.08359165424243598,pair-mask verification,comparisons/figure2a_masked.csv
+Fig. 2A,GC-TDCC²,r_squared,0.998,0.9979446115604867,-5.538843951324868e-05,pair-mask verification,comparisons/figure2a_masked.csv
+Fig. 2A,2TE-2TDMI,slope,3.0,2.9173040865502955,-0.0826959134497045,pair-mask verification,comparisons/figure2a_masked.csv
+Fig. 2A,2TE-2TDMI,r_squared,0.998,0.997955509295686,-4.449070431400415e-05,pair-mask verification,comparisons/figure2a_masked.csv
+Fig. 2A,GC-2TE,slope,2.0,1.863078874821029,-0.13692112517897104,pair-mask verification,comparisons/figure2a_masked.csv
+Fig. 2A,GC-2TE,r_squared,0.998,0.990419867551342,-0.007580132448657961,pair-mask verification,comparisons/figure2a_masked.csv
 Fig. 4B/S6C,HH100/first20,CC/ground_truth_auc,1.0,1.0,0.0,pair-mask verification,comparisons/figure4b_masked.csv
 Fig. 4B/S6C,HH100/first20,MI/ground_truth_auc,1.0,1.0,0.0,pair-mask verification,comparisons/figure4b_masked.csv
 Fig. 4B/S6C,HH100/first20,GC/ground_truth_auc,1.0,1.0,0.0,pair-mask verification,comparisons/figure4b_masked.csv

@@ -103,12 +103,17 @@ def collect_numerical():
         rows.append({"experiment": "Fig. 5G", "condition": label, "metric": "TE similarity",
                      "paper_value": expected, "status": "blocked: NWB"})
 
-    if (COMPARISONS / "figure2a.csv").exists():
-        for entry in pd.read_csv(COMPARISONS / "figure2a.csv").to_dict("records"):
-            for key, reference in (("slope", entry["paper_order"]), ("r_squared", 0.998)):
-                rows.append({"experiment": "Fig. 2A", "condition": entry["residual"], "metric": key,
-                             "paper_value": reference, "observed": entry[key], "status": "computed",
-                             "difference": entry[key] - reference, "source": "comparisons/figure2a.csv"})
+    for filename, scope, condition_key in (
+        ("figure2a.csv", "full matrix", "residual"),
+        ("figure2a_masked.csv", "pair-mask verification", "metric"),
+    ):
+        file = COMPARISONS / filename
+        if file.exists():
+            for entry in pd.read_csv(file).to_dict("records"):
+                for key, reference in (("slope", entry["paper_order"]), ("r_squared", 0.998)):
+                    rows.append({"experiment": "Fig. 2A", "condition": entry[condition_key], "metric": key,
+                                 "paper_value": reference, "observed": entry[key], "status": scope,
+                                 "difference": entry[key] - reference, "source": f"comparisons/{filename}"})
     verification = COMPARISONS / "figure4b_masked.csv"
     if verification.is_file():
         for entry in pd.read_csv(verification).to_dict("records"):

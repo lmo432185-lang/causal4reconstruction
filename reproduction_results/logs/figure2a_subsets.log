@@ -1,0 +1,70 @@
+Checking dt 0.500000 ms
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure2A_author-5be1d02//TGIC2.0-K=5_5bin=0.50delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=2.00e+08
+>> 
+>> >> preprocessing time: 15.893 s (CPU time: 9.090 s)
+>> >> estimation time:    0.007 s (CPU time: 0.007 s)
+>> >> total time:         15.900 s (CPU time: 9.097 s)
+Checking dt 0.250000 ms
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure2A_author-5be1d02//TGIC2.0-K=5_5bin=0.25delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=4.00e+08
+>> 
+>> >> preprocessing time: 27.296 s (CPU time: 13.841 s)
+>> >> estimation time:    0.001 s (CPU time: 0.001 s)
+>> >> total time:         27.297 s (CPU time: 13.842 s)
+Checking dt 0.125000 ms
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure2A_author-5be1d02//TGIC2.0-K=5_5bin=0.12delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=8.00e+08
+>> 
+>> >> preprocessing time: 43.269 s (CPU time: 22.876 s)
+>> >> estimation time:    0.001 s (CPU time: 0.001 s)
+>> >> total time:         43.270 s (CPU time: 22.877 s)
+Checking dt 0.062500 ms
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure2A_author-5be1d02//TGIC2.0-K=5_5bin=0.06delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=1.60e+09
+>> 
+>> >> preprocessing time: 63.998 s (CPU time: 34.735 s)
+>> >> estimation time:    0.009 s (CPU time: 0.005 s)
+>> >> total time:         64.007 s (CPU time: 34.739 s)
+Checking dt 0.031250 ms
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure2A_author-5be1d02//TGIC2.0-K=5_5bin=0.03delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=3.20e+09
+>> 
+>> >> preprocessing time: 122.337 s (CPU time: 66.194 s)
+>> >> estimation time:    0.023 s (CPU time: 0.003 s)
+>> >> total time:         122.360 s (CPU time: 66.197 s)
+Checking dt 0.015625 ms
+Initialize new run ...
+>> mask on, and mask_size=2
+>> save to file :/workspace/causal4reconstruction/reproduction_results/raw_results/panel_verification/Figure2A_author-5be1d02//TGIC2.0-K=5_5bin=0.02delay=3.00T=1.00e+08-HHp=0.25s=0.020f=0.100u=0.100.dat
+>> 
+>> Tmax=1.00e+08 L=6.40e+09
+>> 
+>> >> preprocessing time: 229.544 s (CPU time: 118.813 s)
+>> >> estimation time:    0.001 s (CPU time: 0.001 s)
+>> >> total time:         229.544 s (CPU time: 118.813 s)
+R^2:
+dmi  0.990
+dgc  0.998
+dte  0.998
+dtegc  0.990
+     metric    slope  paper_order  r_squared  paper_r_squared_gt
+2TDMI-TDCC² 1.863948            2   0.990486               0.998
+   GC-TDCC² 2.916408            3   0.997945               0.998
+  2TE-2TDMI 2.917304            3   0.997956               0.998
+     GC-2TE 1.863079            2   0.990420               0.998
