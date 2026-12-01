@@ -144,6 +144,8 @@ def collect_numerical():
                     "source": str(verification.relative_to(RESULTS)),
                 })
     verification = COMPARISONS / "figure3d_masked.csv"
+    if not verification.is_file():
+        verification = COMPARISONS / "figure3d_fit_first20.csv"
     if verification.is_file():
         for entry in pd.read_csv(verification).to_dict("records"):
             for key in ("quadratic_coefficient", "intercept", "r_squared"):

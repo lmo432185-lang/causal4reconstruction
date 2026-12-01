@@ -113,3 +113,6 @@ Fig. 3B,0→1,GC/relative_span,,1.1027919967597484,,pair-mask verification,compa
 Fig. 3B,0→1,GC/order_28_vs_1,,5.741902703629413,,pair-mask verification,comparisons/figure3ab_order_summary.csv
 Fig. 3B,0→1,TE/relative_span,,1.144678764974609,,pair-mask verification,comparisons/figure3ab_order_summary.csv
 Fig. 3B,0→1,TE/order_28_vs_1,,6.235197108136178,,pair-mask verification,comparisons/figure3ab_order_summary.csv
+Fig. 3D,0→1; first 20 strengths,quadratic_coefficient,,0.0105414590796334,,pair-mask verification,comparisons/figure3d_fit_first20.csv
+Fig. 3D,0→1; first 20 strengths,intercept,,-9.22035717995333e-08,,pair-mask verification,comparisons/figure3d_fit_first20.csv
+Fig. 3D,0→1; first 20 strengths,r_squared,,0.9972818889888578,,pair-mask verification,comparisons/figure3d_fit_first20.csv
